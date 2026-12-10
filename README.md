@@ -127,3 +127,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - Adafruit for their reliable IoT platform
 - ESP32 community for their extensive documentation
 
+## Author 
+Ankit Kumar
+Mail:- ankitkr963247@gmail.com

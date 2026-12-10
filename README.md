@@ -127,8 +127,3 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - Adafruit for their reliable IoT platform
 - ESP32 community for their extensive documentation
 
-## ☕ Support
-
-<a href="https://www.buymeacoffee.com/jobinbiju234" target="_blank">
-  <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" alt="Buy Me A Coffee">
-</a>
